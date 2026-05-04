@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CueBoard — Changelog</title>
+<meta name="description" content="Release notes for CueBoard. Every version, every change, in plain English.">
+<meta name="theme-color" content="#14161a">
+<link rel="icon" type="image/png" href="screenshots/app_icon_256.png">
+<style>
+:root {
+  --bg: #14161a; --bg-alt: #1a1d22; --panel: #1d2128; --panel-2: #23272f;
+  --border: #2c313a; --text: #f1f3f5; --text-2: #a4abb6; --text-3: #6f7682;
+  --green: #1ba75d; --green-bright: #2dd577; --teal: #16a094; --teal-bright: #2dd1bf;
+  --yellow: #efb918; --red: #d52a3b;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+             font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+             font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: var(--teal-bright); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code { font-family: var(--mono); font-size: 0.9em; background: var(--panel-2);
+       padding: 1px 5px; border-radius: 3px; color: var(--teal-bright); }
+
+.toc { position: sticky; top: 0; z-index: 50; background: rgba(20,22,26,0.92);
+       backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+.toc-inner { max-width: 1080px; margin: 0 auto; padding: 12px 24px;
+             display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.toc .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--text); }
+.toc .brand img { width: 28px; height: 28px; border-radius: 6px; }
+.toc .links { display: flex; gap: 4px; flex: 1; }
+.toc .links a { color: var(--text-2); padding: 6px 10px; border-radius: 6px;
+                font-size: 13px; font-weight: 600; }
+.toc .links a:hover { color: var(--text); background: var(--panel); text-decoration: none; }
+
+.hero { padding: 64px 24px 24px; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+.eyebrow { font-size: 11px; font-weight: 800; text-transform: uppercase;
+            letter-spacing: 1.2px; color: var(--teal-bright); margin-bottom: 8px; }
+h1 { font-size: 40px; font-weight: 900; letter-spacing: -1px; margin: 0 0 14px; }
+p.lead { font-size: 18px; color: var(--text); margin-bottom: 28px; }
+
+.release { background: var(--panel); border: 1px solid var(--border);
+           border-radius: 14px; padding: 26px; margin: 18px 0; }
+.release header { display: flex; align-items: baseline; gap: 12px;
+                  flex-wrap: wrap; margin-bottom: 12px; }
+.release header .tag {
+  font-family: var(--mono); font-weight: 800; font-size: 13px;
+  background: var(--teal); color: white; padding: 3px 10px; border-radius: 4px;
+}
+.release header .tag.beta { background: var(--yellow); color: black; }
+.release header .tag.upcoming { background: var(--text-3); color: white; }
+.release header h2 { font-size: 22px; font-weight: 800; margin: 0; }
+.release header .date { font-family: var(--mono); font-size: 13px;
+                        color: var(--text-3); }
+.release h3 {
+  font-size: 12px; text-transform: uppercase; letter-spacing: 1px;
+  color: var(--text-3); margin: 18px 0 8px;
+}
+.release h3.added { color: var(--green-bright); }
+.release h3.changed { color: var(--yellow); }
+.release h3.fixed { color: var(--teal-bright); }
+.release ul { padding-left: 22px; color: var(--text-2); margin: 0; }
+.release li { margin-bottom: 6px; }
+.release p.note { font-style: italic; color: var(--text-3);
+                  font-size: 13px; margin-top: 14px; }
+
+footer { background: var(--bg-alt); border-top: 1px solid var(--border);
+         padding: 30px 24px; color: var(--text-3); font-size: 13px;
+         text-align: center; margin-top: 60px; }
+footer a { color: var(--text-2); }
+</style>
+</head>
+<body>
+
+<nav class="toc">
+  <div class="toc-inner">
+    <a class="brand" href="index.html">
+      <img src="screenshots/app_icon_256.png" alt="">
+      CueBoard
+    </a>
+    <div class="links">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#guide">User Guide</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Changelog</div>
+    <h1>Release notes</h1>
+    <p class="lead">
+      Every shipped change, in plain English. Newest at the top. No "various improvements
+      and bug fixes" — if it changed, it's listed.
+    </p>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <article class="release">
+    <header>
+      <span class="tag beta">v1.0 · BETA</span>
+      <h2>Initial public beta</h2>
+      <span class="date">2026-05-04</span>
+    </header>
+    <p>First public TestFlight release. Everything below is in this build.</p>
+
+    <h3 class="added">Cue runner</h3>
+    <ul>
+      <li>30-mic tile grid with state-driven colors (live / muted / will-mute / will-unmute / armed / diverged)</li>
+      <li>GO / BACK / PANIC / RESUME with paced OSC, retry-on-failure, and verify-by-query</li>
+      <li>Cue-Diff strip above GO showing exactly which channels open and mute on next press</li>
+      <li>Multi-cue lookahead row showing the next 3 cues with delta indicators</li>
+      <li>Channel safes — protect click track / intercom from PANIC</li>
+      <li>Crash recovery — relaunch and resume at your last cue</li>
+    </ul>
+
+    <h3 class="added">Inputs</h3>
+    <ul>
+      <li>Bluetooth keyboard: <code>SPACE</code> = GO, <code>backspace</code> = BACK, <code>esc</code> = PANIC, <code>M</code> = RESUME</li>
+      <li>Apple Watch app: GO / BACK / PANIC at the wrist</li>
+      <li>Live Activities + Dynamic Island showing current cue</li>
+      <li>Siri Shortcuts ("Hey Siri, advance CueBoard")</li>
+      <li>MIDI Show Control + custom MIDI bindings (footswitch, piano notes)</li>
+      <li>QLab follower (bidirectional)</li>
+      <li>Voice-Activated GO ("GO!" wake word, opt-in)</li>
+    </ul>
+
+    <h3 class="added">Pro features</h3>
+    <ul>
+      <li>RTA + auto feedback ringout with PEQ notch suggestions</li>
+      <li>Theater Pack: Actor Library, Ensembles, Stage Positions, Backup channel hot-swap</li>
+      <li>DCA Capture from console — DCA changes on the X32 update active cue automatically</li>
+      <li>X32 100-scene management (recall + save + rename)</li>
+      <li>Custom tile layouts</li>
+      <li>Hot-swap backup over Bonjour</li>
+    </ul>
+
+    <h3 class="added">Free for everyone</h3>
+    <ul>
+      <li>Cue runner, mic grid, GO/BACK/PANIC/RESUME, Preflight wizard</li>
+      <li>Channel safes</li>
+      <li>External triggers (BT keyboard, MIDI input)</li>
+      <li>PDF cue-sheet export + CSV mic / cue import</li>
+      <li>Crash recovery + diagnostic bundle</li>
+    </ul>
+
+    <h3 class="added">Other</h3>
+    <ul>
+      <li>Silent Rehearsal Mode — scrub cues without firing OSC, for tech rehearsals</li>
+      <li>LAN web editor + run-mode control surface (any browser on the same Wi-Fi)</li>
+      <li>Bitfocus Companion module (Stream Deck XL etc.)</li>
+      <li>Auto-connect to last X32 on launch</li>
+      <li>Network Doctor + Diagnostics + Send-to-support bundle</li>
+    </ul>
+
+    <p class="note">
+      Beta testers get every Pro feature unlocked for free. Email
+      <a href="mailto:rsoligan@gmail.com?subject=CueBoard%20beta%20invite">rsoligan@gmail.com</a>
+      to join.
+    </p>
+  </article>
+
+  <article class="release">
+    <header>
+      <span class="tag upcoming">v1.1 · PLANNED</span>
+      <h2>Allen &amp; Heath SQ support + AI Hot-Mic Health Check</h2>
+      <span class="date">~6 weeks post-launch</span>
+    </header>
+    <p>The first major after-launch update. Expanding the addressable market and the moat.</p>
+    <h3 class="added">Coming</h3>
+    <ul>
+      <li>Allen &amp; Heath SQ-5 / SQ-6 / SQ-7 support — same cue runner, native SQ OSC dialect</li>
+      <li>AI Hot-Mic Health Check during preflight — Core ML classifies signal health for each channel in 90 seconds</li>
+      <li>Predictive battery / RF alerts when paired with Shure / Sennheiser receivers reporting through the X32</li>
+      <li>Stage Manager annotation channel (second iPad pinning notes onto cues)</li>
+    </ul>
+    <p class="note">Subject to feedback from the v1.0 beta. Priority will be re-shuffled based on real demand.</p>
+  </article>
+
+  <article class="release">
+    <header>
+      <span class="tag upcoming">v1.2+ · ROADMAP</span>
+      <h2>Forensics, scripts, fallback</h2>
+      <span class="date">future</span>
+    </header>
+    <ul>
+      <li>Show forensics recorder — record OSC + audio bus during the show, scrub a synced timeline post-show</li>
+      <li>Script PDF overlay — import script, mark cue points, current line highlighted as cues fire</li>
+      <li>Cellular Wi-Fi fallback — preset hardware kit + app-side detection</li>
+      <li>More console support based on community demand: A&amp;H Qu, Yamaha QL/CL/TF</li>
+    </ul>
+  </article>
+
+</div>
+
+<footer>
+  <a href="index.html">Home</a> ·
+  <a href="privacy.html">Privacy</a> ·
+  <a href="eula.html">EULA</a> ·
+  <a href="support.html">Support</a> ·
+  <a href="mailto:rsoligan@gmail.com">Email</a>
+  <p style="margin-top: 16px; max-width: 720px; margin-left: auto; margin-right: auto;">
+    Not affiliated with Music Tribe. "X32," "M32," "Wing," and "Behringer" are trademarks of Music Tribe IP Ltd.,
+    used solely to identify hardware CueBoard interoperates with (nominative fair use). © 2026 CueBoard.
+  </p>
+</footer>
+
+</body>
+</html>

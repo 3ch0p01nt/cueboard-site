@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CueBoard — Privacy Policy</title>
+<style>
+  body { background: #14161a; color: #f1f3f5; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
+  h1 { font-size: 28px; font-weight: 800; margin-top: 0; }
+  h2 { font-size: 18px; font-weight: 700; margin-top: 28px; color: #f1f3f5; }
+  p, li { font-size: 15px; color: #d8dde4; }
+  a { color: #16a094; }
+  .meta { color: #a4abb6; font-size: 13px; margin-bottom: 32px; }
+  .callout { background: #1d2128; padding: 16px 20px; border-radius: 8px; margin: 20px 0; border-left: 3px solid #1ba75d; }
+</style>
+</head>
+<body>
+<h1>CueBoard — Privacy Policy</h1>
+<p class="meta">Last updated: 2026-05-03</p>
+
+<div class="callout">
+<strong>Plain summary:</strong> This app collects no personal data. Your show files stay on your device and (optionally) in your private iCloud Drive. The app communicates only with mixers on your local Wi-Fi network and with Apple for in-app purchases. No analytics, no tracking, no servers we run.
+</div>
+
+<h2>What we collect</h2>
+<p>Nothing. The CueBoard app does not collect, store, or transmit any personal information about you. We have no servers; we have no analytics; we have no tracking SDKs.</p>
+
+<h2>What stays on your device</h2>
+<ul>
+<li><strong>Show files</strong> (your cue lists, mic assignments, actor names) live in the app's Documents folder on your iPhone or iPad.</li>
+<li><strong>OSC packet logs</strong> for each show session live in the app's Documents/Logs folder. They are never sent anywhere by us.</li>
+<li><strong>Cue checkpoints</strong> for crash recovery live in the app's Documents folder.</li>
+<li><strong>Settings</strong> (last-used X32 IP, paywall state, MIDI bindings) live in iOS UserDefaults on your device.</li>
+</ul>
+
+<h2>iCloud Drive (optional)</h2>
+<p>If you have iCloud Drive enabled and our iCloud entitlement is granted, you may choose to store show files in your private iCloud container. We never have access to that data — it is private to your Apple ID and synced by Apple between your devices using Apple's encryption.</p>
+
+<h2>Network communication</h2>
+<p>The app communicates over your local Wi-Fi network with:</p>
+<ul>
+<li>Your <strong>Behringer X32-family mixer</strong>, using the public OSC protocol over UDP.</li>
+<li>Optional <strong>QLab</strong> instances on your Mac (if you enable QLab Follower).</li>
+<li>Optional <strong>peer device</strong> (if you enable Hot-swap Backup) — another iPhone/iPad running the app and explicitly paired with this one.</li>
+</ul>
+<p>The app may run an embedded <strong>HTTP server on your local Wi-Fi</strong> (port 8080) when you enable the LAN Web Editor. The server is not exposed to the public internet; it accepts connections only from devices on your Wi-Fi.</p>
+
+<h2>Apple services</h2>
+<p>The app uses Apple's StoreKit framework to process in-app purchases (subscriptions and consumable Show Pack purchases). Apple, not us, processes these payments. Apple's privacy policy applies: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>.</p>
+<p>The app uses Apple's MetricKit to receive on-device crash and metric reports. These reports stay on your device unless you choose to share them via the Diagnostics view.</p>
+
+<h2>Local Network Privacy</h2>
+<p>iOS will prompt you the first time the app needs to access your local network (to discover your X32 mixer). You can deny that permission at any time in Settings → Privacy & Security → Local Network. Without it, the discovery scan and web editor will not work, but the rest of the app continues to function with manual IP entry.</p>
+
+<h2>Diagnostic bundle for support</h2>
+<p>The Diagnostics screen has a <strong>Send to support</strong> button that builds a plain-text bundle for troubleshooting. The bundle includes your local Wi-Fi IP address, the show summary (counts only — no character names leave your device), the engine state, the last 100 log events, and a filtered subset of UserDefaults (anything that looks like a password, token, secret, key, auth, or credential is automatically redacted). The bundle is created on your device and only goes anywhere if you explicitly share it through the iOS share sheet — typically by emailing it to support. We never receive it automatically.</p>
+
+<h2>Children</h2>
+<p>This app is not directed to children under 13. We do not knowingly collect any data from children.</p>
+
+<h2>Your rights</h2>
+<p>Because we do not collect or store personal data on our servers, there is nothing for us to delete or export on your behalf. To delete everything the app has stored, uninstall the app and (if you used iCloud Drive) remove the CueBoard folder from iCloud Drive. If you are in a jurisdiction that grants additional rights (e.g. GDPR, CCPA), those rights are limited in scope by the fact that we do not hold any of your personal data on systems we operate.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the "Last updated" date above will change. Significant changes will be surfaced in-app via release notes.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions, contact <a href="mailto:rsoligan@gmail.com">rsoligan@gmail.com</a>.</p>
+
+<p class="meta" style="margin-top: 48px;">© 2026 CueBoard. Behringer and X32 are trademarks of Music Tribe IP Ltd. and are used here only to identify compatible hardware. This product is not affiliated with, endorsed by, or sponsored by Music Tribe.</p>
+</body>
+</html>

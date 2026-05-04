@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CueBoard — Support</title>
+<meta name="description" content="Get help with CueBoard. Contact, FAQ, response times, and bug-report procedure.">
+<meta name="theme-color" content="#14161a">
+<link rel="icon" type="image/png" href="screenshots/app_icon_256.png">
+<style>
+:root {
+  --bg: #14161a; --bg-alt: #1a1d22; --panel: #1d2128; --panel-2: #23272f;
+  --border: #2c313a; --text: #f1f3f5; --text-2: #a4abb6; --text-3: #6f7682;
+  --green: #1ba75d; --green-bright: #2dd577; --teal: #16a094; --teal-bright: #2dd1bf;
+  --yellow: #efb918; --red: #d52a3b;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text);
+             font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+             font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: var(--teal-bright); text-decoration: none; }
+a:hover { text-decoration: underline; }
+code { font-family: var(--mono); font-size: 0.9em; background: var(--panel-2);
+       padding: 1px 5px; border-radius: 3px; color: var(--teal-bright); }
+
+.toc { position: sticky; top: 0; z-index: 50; background: rgba(20,22,26,0.92);
+       backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
+.toc-inner { max-width: 1080px; margin: 0 auto; padding: 12px 24px;
+             display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.toc .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; color: var(--text); }
+.toc .brand img { width: 28px; height: 28px; border-radius: 6px; }
+.toc .links { display: flex; gap: 4px; flex: 1; }
+.toc .links a { color: var(--text-2); padding: 6px 10px; border-radius: 6px;
+                font-size: 13px; font-weight: 600; }
+.toc .links a:hover { color: var(--text); background: var(--panel); text-decoration: none; }
+
+.hero { padding: 64px 24px 24px; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+.eyebrow { font-size: 11px; font-weight: 800; text-transform: uppercase;
+            letter-spacing: 1.2px; color: var(--teal-bright); margin-bottom: 8px; }
+h1 { font-size: 40px; font-weight: 900; letter-spacing: -1px; margin: 0 0 14px; }
+h2 { font-size: 22px; font-weight: 800; margin: 36px 0 10px; color: var(--text); }
+h3 { font-size: 16px; font-weight: 700; margin: 24px 0 6px; color: var(--text); }
+p { color: var(--text-2); margin: 0 0 12px; }
+p.lead { font-size: 18px; color: var(--text); margin-bottom: 28px; }
+
+.contact-card { background: var(--panel); border: 1px solid var(--border);
+                border-radius: 14px; padding: 26px; margin: 18px 0; }
+.contact-card .email { font-family: var(--mono); font-size: 18px; font-weight: 700;
+                       color: var(--teal-bright); }
+.contact-card .meta { font-size: 13px; color: var(--text-3); margin-top: 6px; }
+
+.callout { background: var(--panel); border-left: 3px solid var(--teal);
+           border-radius: 0 8px 8px 0; padding: 14px 18px; margin: 14px 0;
+           font-size: 14px; color: var(--text-2); }
+.callout.warn { border-left-color: var(--yellow); }
+
+ul, ol { padding-left: 22px; color: var(--text-2); }
+li { margin-bottom: 6px; }
+
+footer { background: var(--bg-alt); border-top: 1px solid var(--border);
+         padding: 30px 24px; color: var(--text-3); font-size: 13px;
+         text-align: center; margin-top: 60px; }
+footer a { color: var(--text-2); }
+</style>
+</head>
+<body>
+
+<nav class="toc">
+  <div class="toc-inner">
+    <a class="brand" href="index.html">
+      <img src="screenshots/app_icon_256.png" alt="">
+      CueBoard
+    </a>
+    <div class="links">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#guide">User Guide</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="changelog.html">Changelog</a>
+      <a href="support.html">Support</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Support</div>
+    <h1>Need help?</h1>
+    <p class="lead">
+      CueBoard is built by a single indie developer. Bug reports, feature requests, and
+      pre-show "this isn't working and the doors open in 30 minutes" emails all go to
+      the same inbox — and yes, they get answered.
+    </p>
+
+    <div class="contact-card">
+      <div style="font-size: 11px; font-weight: 800; color: var(--text-3); text-transform: uppercase; letter-spacing: 1px;">Direct contact</div>
+      <div class="email" style="margin-top: 8px;">
+        <a href="mailto:rsoligan@gmail.com?subject=CueBoard%20support">rsoligan@gmail.com</a>
+      </div>
+      <div class="meta">
+        Typical response: under 24 hours weekdays, 24–48 hours weekends.
+        Show-night emergencies marked <code>[SHOW NIGHT]</code> in the subject get triaged within an hour.
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <h2>Before you email — try these</h2>
+  <p>~80% of support emails are answered by these in-app tools. Try them first:</p>
+  <ol>
+    <li><strong>Network Doctor</strong> — ⋯ menu → Network Doctor. Diagnoses Wi-Fi reachability, LAN subnet, X32 ping. If this stays red, no app can help until your network is fixed.</li>
+    <li><strong>Diagnostics → Send to support</strong> — ⋯ menu → Diagnostics → tap the green "Send to support" button. Generates a 3 KB plain-text bundle with engine state, last 100 events, and (redacted) settings. Email it to me along with your description of the problem. This single attachment usually answers half my "what's going on?" questions.</li>
+    <li><strong>The user guide</strong> — most operational questions are covered in <a href="index.html#guide">the guide</a>, especially the <a href="index.html#guide-troubleshoot">troubleshooting section</a>.</li>
+  </ol>
+
+  <h2>What to include in a bug report</h2>
+  <p>The faster I can reproduce the problem, the faster you get a fix. Include:</p>
+  <ul>
+    <li><strong>Diagnostic bundle</strong> (Diagnostics → Send to support → AirDrop or email it)</li>
+    <li><strong>What you did:</strong> "I tapped GO on cue 14 and…"</li>
+    <li><strong>What happened:</strong> "…mic 17 stayed open instead of muting."</li>
+    <li><strong>What you expected:</strong> "…mic 17 should have muted because it's not in cue 15's live list."</li>
+    <li><strong>Hardware</strong> — X32 model + firmware, iPad/iPhone model, iOS version. (The diagnostic bundle includes most of this automatically.)</li>
+  </ul>
+
+  <h2>Show-night emergencies</h2>
+  <div class="callout warn">
+    <strong>If you're in a show <em>right now</em> and something is broken:</strong> stop, breathe, hit
+    <strong>PANIC</strong> if you need to silence the desk, then <strong>RESUME</strong> when you're ready.
+    The X32 keeps its current state regardless of what the iPad is doing — your audio doesn't change just
+    because the app is glitching. If a quick app restart fixes it, the crash-recovery dialog will offer to
+    pick up at your last cue.
+  </div>
+  <p>
+    Email me with subject prefix <code>[SHOW NIGHT]</code> and I'll respond within an hour if I'm awake
+    and at a keyboard. (No 24/7 SLA — I'm one person, not a company. But I will absolutely answer.)
+  </p>
+
+  <h2>Refunds</h2>
+  <p>
+    All purchases (subscriptions, Show Pack, Lifetime) are processed by Apple. Refunds are handled
+    through Apple, not me — I don't have access to your billing record or any way to issue a refund directly.
+    Use Apple's process at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.
+  </p>
+
+  <h2>Beta program (TestFlight)</h2>
+  <p>
+    The app is in TestFlight beta before the App Store launch. To join:
+  </p>
+  <ol>
+    <li>Email <a href="mailto:rsoligan@gmail.com?subject=CueBoard%20beta%20invite">rsoligan@gmail.com</a> with subject "CueBoard beta invite"</li>
+    <li>Tell me what hardware you'll test on (X32 model, iPad model, theater context)</li>
+    <li>I send you a TestFlight invite within a day</li>
+  </ol>
+  <p>
+    Beta testers get every Pro feature unlocked for free during the beta period. In exchange, I ask for
+    one short feedback email after your first show with the app.
+  </p>
+
+  <h2>Privacy concerns</h2>
+  <p>
+    CueBoard collects no personal data — no analytics, no tracking, no third-party SDKs. See the
+    <a href="privacy.html">full privacy policy</a> for details. If you have a specific concern about
+    something the app is doing on your network or device, email me and I'll explain exactly what's
+    happening and why.
+  </p>
+
+  <h2>Hardware compatibility</h2>
+  <p>
+    Today CueBoard supports the Behringer X32 family (X32 / X32 Compact / X32 Producer / X32 Rack /
+    X32 Core), the Midas M32 / M32R lines, the Behringer Wing, and the X-Air series (XR12 / XR16 / XR18).
+    Allen &amp; Heath SQ support is committed for v1.1.
+  </p>
+  <p>
+    <strong>Analog desks</strong> (A&amp;H GL/ZED, Soundcraft Si, Mackie analog) cannot be controlled
+    by any app — they have no remote-control surface. CueBoard cannot help with those.
+  </p>
+  <p>
+    Have a different digital console? Email me — I track requests and prioritize the next console
+    based on demand.
+  </p>
+
+  <h2>Where this site lives</h2>
+  <p>
+    Source code, issue tracker, and feature requests:
+    <a href="https://github.com/rsoligan/cueboard">github.com/rsoligan/cueboard</a>.
+    File an issue if you prefer GitHub to email.
+  </p>
+
+</div>
+
+<footer>
+  <a href="index.html">Home</a> ·
+  <a href="privacy.html">Privacy</a> ·
+  <a href="eula.html">EULA</a> ·
+  <a href="changelog.html">Changelog</a> ·
+  <a href="mailto:rsoligan@gmail.com">Email</a>
+  <p style="margin-top: 16px; max-width: 720px; margin-left: auto; margin-right: auto;">
+    Not affiliated with Music Tribe. "X32," "M32," "Wing," and "Behringer" are trademarks of Music Tribe IP Ltd.,
+    used solely to identify hardware CueBoard interoperates with (nominative fair use). © 2026 CueBoard.
+  </p>
+</footer>
+
+</body>
+</html>
